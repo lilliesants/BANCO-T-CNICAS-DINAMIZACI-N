@@ -1,0 +1,32 @@
+BANCO DE TÉCNICAS DE DINAMIZACIÓN · IES VIRGEN DE LAS NIEVES
+
+ARCHIVOS
+- index.html: interfaz completa de la web.
+- tecnicas.json: datos editables de las nueve técnicas. Es el archivo que debéis modificar para añadir o corregir fichas.
+
+CÓMO EDITAR LAS FICHAS
+Abre tecnicas.json con un editor de texto o Visual Studio Code. Cada técnica es un objeto dentro de la lista. Mantén las comillas, comas y corchetes del formato JSON. Los campos son:
+id, numero, nombre, colectivo, colectivoCompleto, fase, autoras, tiempo, tamano, lugar, material, objetivos (lista), desarrollo (lista), indicadores (lista) y variantes.
+
+CÓMO VER LA WEB
+Como la página carga tecnicas.json por separado, no se debe abrir index.html directamente con doble clic (file://). Hay que servir la carpeta desde un servidor web. Para probarla en un ordenador con Python instalado, abre una terminal dentro de esta carpeta y ejecuta:
+  python -m http.server 8000
+Después visita:
+  http://localhost:8000
+
+CÓMO PUBLICARLA GRATIS CON GITHUB PAGES
+1. Crea un repositorio público en GitHub.
+2. Sube index.html, tecnicas.json y este LEEME.txt a la raíz del repositorio (no dentro de otra carpeta).
+3. En el repositorio, entra en Settings > Pages.
+4. En Build and deployment, selecciona Deploy from a branch.
+5. Elige la rama main y la carpeta /(root), y pulsa Save.
+6. Espera a que GitHub Pages publique la web. La dirección aparecerá en esa misma sección.
+
+Cada ficha tiene una dirección compartible con esta forma:
+  https://TU-USUARIO.github.io/TU-REPOSITORIO/#tecnica/baul-descubrimientos
+
+IMPRESIÓN
+En la ficha, usa «Imprimir / Guardar en PDF». La hoja de impresión oculta los menús y los controles para que salga solo la ficha.
+
+NOTA SOBRE EL CONTENIDO
+Las nueve fichas iniciales reproducen el documento-guía Web3.pdf. El documento asigna las técnicas 4 y 8 a «Lili»; en la web se muestra «Lillie», siguiendo el nombre indicado en el encargo de la página. Las normas de Pallarés y la explicación de las fases se han desarrollado a partir de referencias didácticas complementarias.
